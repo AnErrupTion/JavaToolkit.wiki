@@ -1,0 +1,1 @@
+The `Errors` class should be used by JavaToolkit **only**, and provides one function called `newError` which sets the `errorOccurred` variable from the `System` class to true, then shows and logs the error if one (or more) variable(s) are true in the `System` class (`showErrors` and `logErrors` respectively in this case).
