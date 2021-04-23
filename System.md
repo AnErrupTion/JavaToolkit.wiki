@@ -1,4 +1,4 @@
-The System class provides a few useful variables and functions, notably :
+The `System` class provides a few useful variables and functions, notably :
 
  - The `newLine` variable which determines the correct new line ending for the current running operating system. It is either \n for *nix-based systems or \r\n for Windows-based systems.
  - The `toolkitVersion` variable to determine the current JavaToolkit version. It is mostly served for compatibility purposes.
