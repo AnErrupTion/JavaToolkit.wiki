@@ -1,0 +1,1 @@
+The `Regex` class provides one function `getMatches` to get the regex matches from the respective input and pattern.
